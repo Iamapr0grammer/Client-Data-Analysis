@@ -1,0 +1,4 @@
+W tym projecie użyję pandas by wyciągnąć dane z Excela, tworząc z tego bazę danych.
+SQLite do operacji na danych i python do automatyzacji.
+
+Rezultat będzie ptymitywna analiza, z której wyciągnę wnioski i przygotuje prezentację.
